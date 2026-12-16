@@ -1,0 +1,17 @@
+sons-of-the-forest
+sons-of-the-forest-windows
+sons-of-the-forest-offline
+sons-of-the-forest-tool
+sons-of-windows
+sons-of-offline
+sons-of-tool
+sons-of-the-forest-save-editor
+sons-of-the-forest-config-editor
+sons-of-the-forest-profile-manager
+sons-of-the-forest-save-editor-windows
+sons-of-the-forest-inventory-editor
+sons-of-the-forest-stat-editor
+sons-of-the-forest-world-state
+sons-of-the-forest-backups
+sons-of-the-forest-resource-counters
+sons-of-the-forest-base-checklist
